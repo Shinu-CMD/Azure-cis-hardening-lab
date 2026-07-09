@@ -14,7 +14,7 @@ Section 1 — Identity and Access Management
 
 
 Notes:
-(fill in as completed)
+1.1-1.3, the control was already met by platform default (MFA ON and enforced for all accounts)
 
 Section 2 — Microsoft Defender for Cloud
 
