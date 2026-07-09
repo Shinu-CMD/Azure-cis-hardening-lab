@@ -15,6 +15,8 @@ Section 1 — Identity and Access Management
 
 Notes:
 1.1-1.3, the control was already met by platform default (MFA ON and enforced for all accounts)
+1.4, found guest invite settings at "anyone in the organization can invite guest users including guests and non admins" (default, the most permissive option). Restricted to "only users assigned to specific admin roles can invite guest users" --> Reduces vulnerability, before any account, including a non-admin or a compromised one could incite external gursts into the directory; now confined to trusted admin roles. As of now, 0 guest accounts exist in the tenant.
+Guest user accress level found as "same access as members" (most permissive) notably not Microsofts documented default of "limited access" meaning the tenant was on the most exposed available config on both settings; changed to "restricted to own directory objects" (most restrictive), appropriate decision given zero active guests in this tenant.
 
 Section 2 — Microsoft Defender for Cloud
 
