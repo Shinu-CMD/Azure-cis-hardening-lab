@@ -29,7 +29,7 @@ Full control-by-control tracking lives in [`docs/hardening-checklist.md`](docs/h
 |---|---|---|---|
 | MFA enforced on privileged accounts | _pending_ | _pending_ | 1.1 |
 | Legacy authentication blocked | _pending_ | _pending_ | 1.1 |
-| Guest / unused role assignments reviewed | _pending_ | _pending_ | 1.x |
+| Guest / unused role assignments reviewed | Invite permissions: "Anyone including guests and non admins" | Restricted to admin-roles-only | 1.4 |
 | Microsoft Defender for Cloud enabled | _pending_ | _pending_ | 2.x |
 | Activity Log routed to Log Analytics | _pending_ | _pending_ | 5.1 |
 | NSGs reviewed for open inbound management ports | _pending_ | _pending_ | 6.x |
